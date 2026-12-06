@@ -1,0 +1,49 @@
+<style>
+#news{scroll-margin-top:5.5rem}.news-preview{container-type:inline-size}.news-preview-entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,14rem);gap:.65rem 1.3rem;align-items:center;margin:.6rem 0 1.35rem}
+.news-preview-copy h3{margin:0 0 .2rem;font-size:1.1em;line-height:1.25}.news-preview-copy time{display:block;font-size:.85em;font-weight:600;margin-bottom:.3rem}.news-preview-copy p{margin:0}
+.news-preview-figure{display:block;justify-self:end;width:min(100%,226px);overflow:hidden;border-radius:8px;border:1px solid #b3c4b7;background:#193f35;line-height:0}.news-preview-figure svg{display:block;width:100%;height:auto}.news-preview-figure:focus-visible,.news-preview-figure:hover{outline:2px solid #638972;outline-offset:3px}
+@container(max-width:510px){.news-preview-entry{grid-template-columns:1fr}.news-preview-figure{justify-self:start;width:min(100%,200px)}}
+@keyframes nw-query{0%,5%{opacity:0;stroke-dashoffset:1}8%{opacity:1;stroke-dashoffset:1}22%,29%{opacity:1;stroke-dashoffset:0}38%,100%{opacity:0;stroke-dashoffset:0}}
+@keyframes nw-walk{0%,22%{opacity:0;stroke-dashoffset:1}26%{opacity:1;stroke-dashoffset:1}50%,58%{opacity:1;stroke-dashoffset:0}68%,100%{opacity:0;stroke-dashoffset:0}}
+@keyframes nw-use{0%,49%{opacity:0;stroke-dashoffset:1}52%{opacity:1;stroke-dashoffset:1}70%,80%{opacity:1;stroke-dashoffset:0}89%,100%{opacity:0;stroke-dashoffset:0}}
+@keyframes nw-ring{0%,66%,92%,100%{opacity:0}74%,80%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){.news-preview-figure.in-view .nw-query{animation:nw-query 6s infinite}.news-preview-figure.in-view .nw-walk{animation:nw-walk 6s infinite}.news-preview-figure.in-view .nw-use{animation:nw-use 6s infinite}.news-preview-figure.in-view .nw-ring{animation:nw-ring 6s infinite}}
+</style>
+
+<section aria-labelledby="news" class="news-preview">
+<h2 id="news">News</h2>
+<div class="news-preview-entry"><div class="news-preview-copy">
+<h3><a href="https://haikangdeng.github.io/publication/leannav/">Explore LeanNav: results and interactive proofs</a></h3>
+<time datetime="2026-12">Dec 2026</time>
+<p>We’ve released a preview of <strong>LeanNav</strong>. How does a prover find the lemma it needs when its first search comes up short? Follow two real searches through Mathlib’s dependency graph and see exactly where each lemma enters the proof.</p>
+</div><a class="news-preview-figure" href="https://haikangdeng.github.io/publication/leannav/#explore" aria-label="Explore the calculus proof: from a shared dependency to the integral identity"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 136" aria-hidden="true" focusable="false" class="news-walk">
+  <defs>
+    <pattern id="nw-grid" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#d0ecdd" opacity=".20"/></pattern>
+  </defs>
+  <rect width="248" height="136" fill="#f6f4ea"/>
+  <path d="M0 0H248V83H0Z" fill="#193f35"/><path d="M0 0H248V83H0Z" fill="url(#nw-grid)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M49 47H84" stroke="#96d0db" stroke-width="1.4" stroke-dasharray="2 4"/>
+    <path d="M84 47L141 29L202 47" stroke="#97c0a7" stroke-width="1.7"/>
+    <path d="M202 47C222 47 229 52 229 66V83Q229 96 212 96" stroke="#bd9456" stroke-width="1.5"/>
+    <g stroke-width="3.2" stroke-dasharray="1 1">
+      <path class="nw-pulse nw-query" opacity="0" pathLength="1" d="M49 47H84" stroke="#a6e5ff"/>
+      <path class="nw-pulse nw-walk" opacity="0" pathLength="1" d="M84 47L141 29L202 47" stroke="#cdf6c6"/>
+      <path class="nw-pulse nw-use" opacity="0" pathLength="1" d="M202 47C222 47 229 52 229 66V83Q229 96 212 96" stroke="#ffc15c"/>
+    </g>
+  </g>
+  <rect x="9" y="37" width="42" height="20" rx="10" fill="#234f44" stroke="#91b5a9"/>
+  <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="550">
+    <text x="30" y="51" fill="#f0fbf3">Query</text>
+    <circle cx="84" cy="47" r="4.8" fill="#9cd2e0"/><text x="84" y="70" fill="#d9efef">Dense hit</text>
+    <circle cx="141" cy="29" r="4.7" fill="#adcfb7"/><text x="141" y="16" fill="#d8e9db">Shared dependency</text>
+    <circle cx="202" cy="47" r="9" fill="none" stroke="#c29b5a" stroke-width="1"/><circle cx="202" cy="47" r="4.8" fill="#ffcf80"/>
+    <text x="202" y="70" fill="#ffdb9b">Lemma</text>
+  </g>
+  <text x="12" y="100" font-family="system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.15" fill="#476354">PROOF STEP</text>
+  <text x="12" y="122" font-family="Georgia,serif" font-style="italic" font-size="18" fill="#203e32">F(b) − F(a) = ∫ₐᵇ F′(x) dx</text>
+  <circle cx="209" cy="96" r="5" fill="#d6a353" stroke="#8d641f"/>
+  <circle class="nw-ring" cx="209" cy="96" r="9" fill="none" stroke="#bd872e" opacity="0"/>
+</svg>
+</a>
+</div><script>(()=>{const card=document.querySelector(".news-preview-figure");if(!("IntersectionObserver" in window))return;let visible=false;const sync=()=>card.classList.toggle("in-view",visible&&!document.hidden);new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()},{threshold:0.25}).observe(card);document.addEventListener("visibilitychange",sync)})();</script></section>

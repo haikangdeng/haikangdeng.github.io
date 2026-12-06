@@ -8,6 +8,8 @@ Hi, I am Haikang Deng, a third-year PhD student at UCLA under the supervision of
 My research focuses on AI for Mathematics and controllable generation.
 I did my undergrad at UNC Chapel Hill where I was advised by [Prof. Colin Raffel](https://colinraffel.com/).
 
+{% include leannav-news.html %}
+
 ## Research
 
 <div class="pub-entry" id="leannav-preview" style="margin-bottom: 1rem;">
