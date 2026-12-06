@@ -10,6 +10,14 @@ I did my undergrad at UNC Chapel Hill where I was advised by [Prof. Colin Raffel
 
 ## Research
 
+<div class="pub-entry" id="leannav-preview" style="margin-bottom: 1rem;">
+  <strong><a href="/publication/leannav/">LeanNav: Proof-Guided Search over the Lean Library Graph</a></strong><br />
+  <span class="pub-authors" style="display:block; margin:0.1rem 0 0.2rem 0; line-height:1.25;"><b>Haikang Deng</b>, Jia-Chen Gu, Yuxuan Lu, Di Wu, Yihan Xu, Weichen Winston Yin, Junyi Zhang, Kai-Wei Chang, Nanyun Peng, Amit Sahai, Wei Wang</span>
+  <em>Research preview, 2026</em><br />
+  LeanNav follows dependencies in Mathlib to find lemmas and uses the current proof step to decide which ones to return.<br />
+  <a href="/publication/leannav/">Project page</a>
+</div>
+
 {% assign pubs = site.publications | sort: "date" | reverse %}
 
 {% for pub in pubs %}

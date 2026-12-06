@@ -1,8 +1,5 @@
 ---
-layout: single
-title: "LeanNav: Graph Navigation for Agent-Guided Search in Formal Mathematics"
-permalink: /publication/leannav
-author_profile: false
+title: "LeanNav: Proof-Guided Search over the Lean Library Graph"
+permalink: /publication/leannav.html
+redirect_to: /publication/leannav/
 ---
-
-**Haikang Deng**, Jia-Chen Gu, Yuxuan Lu, Di Wu, Yihan Xu, Weichen Winston Yin, Junyi Zhang, Nanyun Peng
